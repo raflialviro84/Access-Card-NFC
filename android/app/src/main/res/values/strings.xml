@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KunciNFC</string>
+    <string name="hce_service_desc">Emulasi Kartu Akses KunciNFC (Rust HCE)</string>
+    <string name="hce_aid_group_desc">Kartu Akses Apartemen dan Gerbang KunciNFC</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/hce_service_desc"
+    android:requireDeviceUnlock="false">
+
+    <aid-group
+        android:category="other"
+        android:description="@string/hce_aid_group_desc">
+        <!-- NFC Forum Type 4 Tag NDEF Application AID -->
+        <aid-filter android:name="D2760000850101" />
+        <!-- KunciNFC Default Access Card AID -->
+        <aid-filter android:name="F04B554E434901" />
+        <!-- Common Custom Building / Residential Smart Gate Proprietary AIDs -->
+        <aid-filter android:name="F0010203040506" />
+        <aid-filter android:name="F222222222" />
+    </aid-group>
+</host-apdu-service>
